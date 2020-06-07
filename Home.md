@@ -18,7 +18,7 @@
 
 <p><h2>Desarrollo:  </h2></p>
 <p>La práctica la hemos desarrollado en R. Para su correcta ejecución, se necesita instalar las siguientes librerías:</p>
-<ul>
+<ul><li>install.packages("jpeg")</li><li>install.packages("RCurl")</li>
 <li>install.packages("dplyr")</li>
 <li>install.packages("boot")</li>
 <li>install.packages("knitr")</li>
